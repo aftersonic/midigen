@@ -1,0 +1,10 @@
+/midigen
+
+# Generated MIDI everywhere except the small public demo under examples/.
+*.mid
+!examples/*.mid
+
+# Personal workspace contents (README is tracked via work/.gitignore exceptions — see work/README.md)
+work/*
+!work/.gitignore
+!work/README.md

@@ -1,0 +1,41 @@
+{
+  "title": "Example - C Major Arpeggio",
+  "tempo": 96,
+  "time_signature": {
+    "numerator": 4,
+    "denominator": 4
+  },
+  "ticks_per_quarter": 480,
+  "tracks": [
+    {
+      "name": "Example Lead",
+      "channel": 0,
+      "notes": [
+        {
+          "pitch": 60,
+          "start": 0,
+          "duration": 480,
+          "velocity": 90
+        },
+        {
+          "pitch": 64,
+          "start": 480,
+          "duration": 480,
+          "velocity": 90
+        },
+        {
+          "pitch": 67,
+          "start": 960,
+          "duration": 480,
+          "velocity": 90
+        },
+        {
+          "pitch": 72,
+          "start": 1440,
+          "duration": 960,
+          "velocity": 88
+        }
+      ]
+    }
+  ]
+}
